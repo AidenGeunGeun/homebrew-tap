@@ -1,6 +1,6 @@
 cask "vein" do
-  version "0.1.4"
-  sha256 "253d141c39da0e4628c9c685dddf1f644122d1bc93effafc120741888708098c"
+  version "0.1.5"
+  sha256 "54b64ec44054f5a45938d671c172f0250afa3e5bd87528471848c03121e95856"
 
   url "https://github.com/AidenGeunGeun/Vein/releases/download/v#{version}/Vein.dmg"
   name "Vein"
